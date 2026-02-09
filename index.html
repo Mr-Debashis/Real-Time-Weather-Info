@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon/favicon.ico" type="image/x-icon">
+    <title>Real Time Weather Info - Debashis Patra</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="leaflet/leaflet.css"/>
+  
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Map Container -->
+    <div id="map" class="map"></div>
+    <div id="coords">Coordinates: </div>  <!-- Container for Corrdinates -->
+  
+    <div id="weather-info" class="weather-info">
+      <h2>Real Time Weather Details</Details></h2>
+      <div id="city-name"></div>
+      <div id="temperature"></div>
+      <div id="humidity"></div>
+      <div id="weather-description"></div>
+
+      <!-- Weather Icon & Name -->
+      <div id="weather-display">
+        <img id="weather-icon" src="" alt="Weather Icon" style="display: none;">
+        <span id="weather-name"></span>
+      </div>
+
+      <!-- Wind Info -->
+      <div id="wind-info">
+        <span id="wind-speed"></span>
+        <img id="wind-arrow" src="" alt="Wind Direction" class="wind-arrow">
+      </div>
+
+      <button id="reset-btn">Reset Map</button>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="leaflet/leaflet.js"></script>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+  </body>
+</html>
